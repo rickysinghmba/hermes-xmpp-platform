@@ -114,6 +114,11 @@ Read this before installing.
   private CA must meet them: at most 825 days of validity, a server-authentication key usage,
   and a matching subject alternative name.
 
+## Roadmap
+
+Planned next: voice messages and files, and live tests in CI. See
+[ROADMAP.md](https://github.com/rickysinghmba/hermes-xmpp-platform/blob/main/ROADMAP.md).
+
 ## Development
 
 Unit tests need only Python and pytest:
