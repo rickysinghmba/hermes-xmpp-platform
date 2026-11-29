@@ -10,6 +10,8 @@ Gajim, Dino or Monal, through any standard server, such as Prosody or ejabberd.
 - **Encrypted transport only.** The connection always uses TLS with certificate checks. There
   is no option to turn that off.
 
+[![CI](https://github.com/rickysinghmba/hermes-xmpp-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/rickysinghmba/hermes-xmpp-platform/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 > **Status: 0.1, early.** Tested with Hermes Agent 0.23.5 and a Prosody 13 server on macOS:
 > direct messages, rooms, access control and replies through a running gateway. Not tested yet:
 > ejabberd, public servers, Linux, and scheduled deliveries from a real cron job. Text only for
