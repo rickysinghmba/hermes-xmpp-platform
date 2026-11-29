@@ -1,0 +1,68 @@
+name: xmpp-platform
+label: XMPP
+kind: platform
+version: "0.1.0"
+manifest_version: 2
+description: >
+  XMPP (Jabber) gateway adapter for Hermes Agent. Connects one XMPP account
+  so people can message Hermes directly or mention it in group chat rooms.
+  Works with any standard XMPP server, such as Prosody or ejabberd.
+author: rickysinghmba
+license: MIT
+homepage: https://github.com/rickysinghmba/hermes-xmpp-platform
+tags: [gateway, platform, xmpp, jabber, chat]
+requires_hermes: ">=0.23.5"
+requires_env:
+  - name: XMPP_JID
+    description: "The XMPP address Hermes signs in as (e.g. hermes@example.org)"
+    prompt: "Hermes's XMPP address"
+    password: false
+  - name: XMPP_PASSWORD
+    description: "Password for that XMPP account"
+    prompt: "XMPP password"
+    password: true
+optional_env:
+  - name: XMPP_HOST
+    description: "Server host, if it differs from the address's domain (default: looked up from DNS)"
+    prompt: "XMPP server host (optional)"
+    password: false
+  - name: XMPP_PORT
+    description: "Server port when XMPP_HOST is set (default: 5222)"
+    prompt: "XMPP server port"
+    password: false
+  - name: XMPP_DIRECT_TLS
+    description: "With XMPP_HOST: use TLS from the first byte (usually port 5223) instead of STARTTLS (default: false)"
+    prompt: "Use direct TLS? (true/false)"
+    password: false
+  - name: XMPP_ROOMS
+    description: "Group chat rooms to join, comma-separated (e.g. team@conference.example.org)"
+    prompt: "Rooms to join (comma-separated)"
+    password: false
+  - name: XMPP_NICKNAME
+    description: "Hermes's nickname in rooms (default: hermes)"
+    prompt: "Room nickname"
+    password: false
+  - name: XMPP_REQUIRE_MENTION
+    description: "In rooms, only answer messages that mention the nickname (default: true)"
+    prompt: "Require a mention in rooms? (true/false)"
+    password: false
+  - name: XMPP_ALLOWED_USERS
+    description: "Comma-separated XMPP addresses allowed to talk to Hermes"
+    prompt: "Allowed addresses (comma-separated)"
+    password: false
+  - name: XMPP_ALLOW_ALL_USERS
+    description: "Allow anyone who can message the account to use Hermes (not recommended)"
+    prompt: "Allow all users? (true/false)"
+    password: false
+  - name: XMPP_GROUP_ALLOWED_CHATS
+    description: "Comma-separated room addresses where every member may talk to Hermes"
+    prompt: "Rooms where everyone is allowed (comma-separated)"
+    password: false
+  - name: XMPP_HOME_CHANNEL
+    description: "Address or room for scheduled (cron) deliveries"
+    prompt: "Home address or room (optional)"
+    password: false
+  - name: XMPP_CA_FILE
+    description: "Path to a CA certificate file, for a server with a private certificate authority"
+    prompt: "CA certificate file (optional)"
+    password: false

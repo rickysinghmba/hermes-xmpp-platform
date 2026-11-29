@@ -1,0 +1,9 @@
+[project]
+name = "hermes-xmpp-platform"
+version = "0.1.0"
+description = "XMPP (Jabber) gateway adapter for Hermes Agent"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "slixmpp>=1.10,<2",
+]
